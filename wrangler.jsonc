@@ -19,7 +19,7 @@
     "ADMIN_USERNAME": "snp",
     "APP_VERSION": "0.1.0",
     // MCP / OAuth / API-key endpoints are disabled unless this is "true".
-    "ENABLE_MCP_OAUTH": "false"
+    "ENABLE_MCP_OAUTH": "true"
   },
 
   "d1_databases": [
